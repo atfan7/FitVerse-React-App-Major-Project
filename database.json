@@ -1,0 +1,558 @@
+{
+  "enquiries": [
+    {
+      "id": "864e",
+      "name": "John Cooper",
+      "mobile": "909090909",
+      "email": "johnCoop@gmail.com",
+      "message": "Interested"
+    },
+    {
+      "id": "6eec",
+      "name": "Suresh Kumar",
+      "mobile": "5656565454",
+      "email": "sureshk@gmail.com",
+      "message": "Interested"
+    },
+    {
+      "id": "c7f0",
+      "name": "Yogitha",
+      "mobile": "5454343234",
+      "email": "yogitha@gmail.com",
+      "message": "Interested"
+    },
+    {
+      "id": "1f63",
+      "name": "Trisha",
+      "mobile": "9090987987",
+      "email": "trisha@gmail.com",
+      "message": "Interested"
+    },
+    {
+      "id": "e828",
+      "name": "Hammad",
+      "mobile": "4545345676",
+      "email": "hammad@gmail.com",
+      "message": "Interested"
+    },
+    {
+      "id": "4977",
+      "name": "Aleek",
+      "mobile": "4567654567",
+      "email": "aleek@gmail.com",
+      "message": "Interested Please revert"
+    },
+    {
+      "id": "fac7",
+      "name": "Anmol",
+      "mobile": "4323454565",
+      "email": "anmol@gmail.com",
+      "message": "Interested "
+    },
+    {
+      "id": "d64d",
+      "name": "Taru",
+      "mobile": "9090989898",
+      "email": "taru@gmail.com",
+      "message": "hey"
+    },
+    {
+      "id": "b3c2",
+      "name": "Bala",
+      "mobile": "2323434345",
+      "email": "bala@gmail.com",
+      "message": "hello"
+    },
+    {
+      "id": "8010",
+      "name": "Atfan edit",
+      "mobile": "123456789",
+      "email": "gggg@gmail.com",
+      "message": "hello"
+    },
+    {
+      "id": "d19f",
+      "name": "atfan",
+      "mobile": "1234567890",
+      "email": "zaid@gmail.com",
+      "message": "hi"
+    },
+    {
+      "id": "d21c",
+      "name": "",
+      "mobile": "",
+      "email": "",
+      "message": ""
+    },
+    {
+      "id": "131b",
+      "name": "ssdsd",
+      "mobile": "sdsdsd",
+      "email": "assds@gmail.com",
+      "message": "sdsdsd"
+    },
+    {
+      "id": "2c5e"
+    },
+    {
+      "id": "5370",
+      "name": "test1",
+      "number": "123456",
+      "email": "sdsdssd@gamil.com",
+      "message": "dffdf"
+    },
+    {
+      "id": "c245",
+      "name": "Last test sunday",
+      "number": "1234567890",
+      "email": "lasttest@gmail.com",
+      "message": "last test message "
+    }
+  ],
+  "classes": [
+    {
+      "name": "Yoga Plus",
+      "description": "Stretch, breathe, and reconnect in calming yoga sessions.",
+      "duration": "40 minutes",
+      "level": "Intermediate",
+      "category": "Cardio & Strength",
+      "image": "https://yourdomain.com/images/yoga.jpg",
+      "id": "bec3"
+    },
+    {
+      "name": "HIIT",
+      "description": "High-energy workouts to burn fat and build endurance.",
+      "duration": "45 minutes",
+      "level": "Intermediate",
+      "category": "Cardio & Strength",
+      "image": "https://yourdomain.com/images/hiit.jpg",
+      "id": "bb6a"
+    },
+    {
+      "name": "Meditation",
+      "description": "Calm your mind and improve focus with guided meditation.",
+      "duration": "30 minutes",
+      "level": "Intermediate",
+      "category": "Mind & Body",
+      "image": "https://yourdomain.com/images/meditation.jpg",
+      "id": "d317"
+    },
+    {
+      "name": "Pilates",
+      "description": "Improve core strength, posture, and flexibility with low-impact Pilates sessions.",
+      "duration": "50 minutes",
+      "level": "Beginner",
+      "category": "Strength & Flexibility",
+      "image": "https://yourdomain.com/images/pilates.jpg",
+      "id": "006a"
+    },
+    {
+      "name": "Zumba Go",
+      "description": "Dance your way to fitness with energetic and fun Zumba routines for all levels.",
+      "duration": "50 minutes",
+      "level": "Intermediate",
+      "category": "Dance & Cardio",
+      "image": "https://yourdomain.com/images/zumba.jpg",
+      "id": "68f1"
+    },
+    {
+      "name": "Mindfulness & Breathwork",
+      "description": "Learn to control stress and stay grounded through mindful breathing techniques and practices.",
+      "duration": "40 minutes",
+      "level": "Intermediate",
+      "category": "Mind & Body",
+      "image": "https://yourdomain.com/images/breathwork.jpg",
+      "id": "263b"
+    },
+    {
+      "id": "65eb",
+      "name": "Zumba Mix",
+      "description": "high intensity ",
+      "duration": "60 Minutes",
+      "level": "Intermediate",
+      "category": "Cardio"
+    },
+    {
+      "id": "7de3",
+      "name": "Pilates Advanced",
+      "description": "High intensity ",
+      "duration": "30 Minutes",
+      "level": "Beginner",
+      "category": "Strength"
+    }
+  ],
+  "trainers": [
+    {
+      "name": "Aarav Mehta",
+      "specialization": "Yoga & Meditation",
+      "description": "Certified in Hatha and Vinyasa Yoga with 8+ years of teaching experience.",
+      "image": "/images/t1.jpg",
+      "id": "b8a2"
+    },
+    {
+      "name": "Sanya Kapoor",
+      "specialization": "HIIT & Strength Training",
+      "description": "Passionate fitness coach helping you push your limits safely and effectively.",
+      "image": "/images/t2.jpg",
+      "id": "d031"
+    },
+    {
+      "name": "Rohan Das",
+      "specialization": "Zumba & Cardio",
+      "description": "High-energy Zumba instructor bringing joy and sweat to every session.",
+      "image": "/images/t3.jpg",
+      "id": "3ec4"
+    },
+    {
+      "id": "0ed7",
+      "name": "Leo Nolan",
+      "specialization": "Yoga & Meditation",
+      "description": "I specialise in advanced Yoga claases for adults ",
+      "image": "/images/t4.jpg"
+    },
+    {
+      "id": "3897",
+      "name": "Naru Belch",
+      "specialization": "Zumba & Cardio",
+      "description": "Masters in Physical Education. Specialist in Zumba category",
+      "image": "/images/t5.jpg"
+    },
+    {
+      "id": "65e6",
+      "name": "Bizz",
+      "specialization": "HIIT & Strength Training",
+      "description": "Strength pro",
+      "image": "/images/t6.jpg"
+    },
+    {
+      "id": "11ef",
+      "name": "Shineal",
+      "specialization": "Yoga & Meditation",
+      "description": "Expert yoga professional",
+      "image": "/images/t7.jpg"
+    },
+    {
+      "id": "c163",
+      "name": "Ronny",
+      "specialization": "Zumba & Cardio",
+      "description": "Expert Cardio professional",
+      "image": "/images/t8.jpg"
+    }
+  ],
+  "schedules": [
+    {
+      "classTitle": "Yoga",
+      "time": "6:00 – 7:00 AM",
+      "day": "Mon",
+      "trainer": "Aarav Mehta",
+      "status": "Open",
+      "id": "8500"
+    },
+    {
+      "classTitle": "Pilates",
+      "time": "6:00 – 7:00 AM",
+      "day": "Tue",
+      "trainer": "Khusboo Shah",
+      "status": "Open",
+      "id": "8924"
+    },
+    {
+      "classTitle": "Yoga",
+      "time": "6:00 – 7:00 AM",
+      "day": "Wed",
+      "trainer": "Aarav Mehta",
+      "status": "Open",
+      "id": "5548"
+    },
+    {
+      "classTitle": "Pilates",
+      "time": "6:00 – 7:00 AM",
+      "day": "Thu",
+      "trainer": "Khusboo Shah",
+      "status": "Open",
+      "id": "88d2"
+    },
+    {
+      "classTitle": "HIIT",
+      "time": "6:00 – 7:00 AM",
+      "day": "Fri",
+      "trainer": "Sanya Kapoor",
+      "status": "Open",
+      "id": "ab05"
+    },
+    {
+      "classTitle": "Yoga",
+      "time": "6:00 – 7:00 AM",
+      "day": "Sat",
+      "trainer": "Aarav Mehta",
+      "status": "Open",
+      "id": "aa50"
+    },
+    {
+      "classTitle": "HIIT",
+      "time": "7:30 – 8:30 AM",
+      "day": "Mon",
+      "trainer": "Sanya Kapoor",
+      "status": "Open",
+      "id": "5828"
+    },
+    {
+      "classTitle": "Meditation",
+      "time": "7:30 – 8:30 AM",
+      "day": "Tue",
+      "trainer": "Aarav Mehta",
+      "status": "Open",
+      "id": "c584"
+    },
+    {
+      "classTitle": "Strength Flow",
+      "time": "7:30 – 8:30 AM",
+      "day": "Wed",
+      "trainer": "Sanya Kapoor",
+      "status": "Open",
+      "id": "2f33"
+    },
+    {
+      "classTitle": "Zumba",
+      "time": "7:30 – 8:30 AM",
+      "day": "Thu",
+      "trainer": "Rohan Das",
+      "status": "Open",
+      "id": "9dd3"
+    },
+    {
+      "classTitle": "Mindfulness",
+      "time": "7:30 – 8:30 AM",
+      "day": "Fri",
+      "trainer": "Aarav Mehta",
+      "status": "Open",
+      "id": "d54d"
+    },
+    {
+      "classTitle": "Zumba",
+      "time": "7:30 – 8:30 AM",
+      "day": "Sat",
+      "trainer": "Rohan Das",
+      "status": "Open",
+      "id": "ae14"
+    },
+    {
+      "classTitle": "Pilates",
+      "time": "10:00 – 11:00 AM",
+      "day": "Mon",
+      "trainer": "Khusboo Shah",
+      "status": "Open",
+      "id": "f1d6"
+    },
+    {
+      "classTitle": "Yoga",
+      "time": "10:00 – 11:00 AM",
+      "day": "Tue",
+      "trainer": "Aarav Mehta",
+      "status": "Open",
+      "id": "42b8"
+    },
+    {
+      "classTitle": "Zumba",
+      "time": "10:00 – 11:00 AM",
+      "day": "Wed",
+      "trainer": "Rohan Das",
+      "status": "Open",
+      "id": "4972"
+    },
+    {
+      "classTitle": "HIIT",
+      "time": "10:00 – 11:00 AM",
+      "day": "Thu",
+      "trainer": "Sanya Kapoor",
+      "status": "Open",
+      "id": "9852"
+    },
+    {
+      "classTitle": "Yoga",
+      "time": "10:00 – 11:00 AM",
+      "day": "Fri",
+      "trainer": "Aarav Mehta",
+      "status": "Open",
+      "id": "f5de"
+    },
+    {
+      "classTitle": "Strength Flow",
+      "time": "10:00 – 11:00 AM",
+      "day": "Sat",
+      "trainer": "Sanya Kapoor",
+      "status": "Open",
+      "id": "aeea"
+    },
+    {
+      "classTitle": "Mindfulness",
+      "time": "5:00 – 6:00 PM",
+      "day": "Mon",
+      "trainer": "Aarav Mehta",
+      "status": "Open",
+      "id": "c82c"
+    },
+    {
+      "classTitle": "Strength Flow",
+      "time": "5:00 – 6:00 PM",
+      "day": "Tue",
+      "trainer": "Sanya Kapoor",
+      "status": "Open",
+      "id": "6d8f"
+    },
+    {
+      "classTitle": "Pilates",
+      "time": "5:00 – 6:00 PM",
+      "day": "Wed",
+      "trainer": "Khusboo Shah",
+      "status": "Open",
+      "id": "9085"
+    },
+    {
+      "classTitle": "Zumba",
+      "time": "5:00 – 6:00 PM",
+      "day": "Thu",
+      "trainer": "Rohan Das",
+      "status": "Open",
+      "id": "95ee"
+    },
+    {
+      "classTitle": "Meditation",
+      "time": "5:00 – 6:00 PM",
+      "day": "Fri",
+      "trainer": "Aarav Mehta",
+      "status": "Open",
+      "id": "c22a"
+    },
+    {
+      "classTitle": "Yoga",
+      "time": "5:00 – 6:00 PM",
+      "day": "Sat",
+      "trainer": "Aarav Mehta",
+      "status": "Open",
+      "id": "ad56"
+    },
+    {
+      "classTitle": "Yoga",
+      "time": "6:30 – 7:30 PM",
+      "day": "Mon",
+      "trainer": "Aarav Mehta",
+      "status": "Open",
+      "id": "b9c0"
+    },
+    {
+      "classTitle": "HIIT",
+      "time": "6:30 – 7:30 PM",
+      "day": "Tue",
+      "trainer": "Sanya Kapoor",
+      "status": "Open",
+      "id": "b1a6"
+    },
+    {
+      "classTitle": "Mindfulness",
+      "time": "6:30 – 7:30 PM",
+      "day": "Wed",
+      "trainer": "Aarav Mehta",
+      "status": "Open",
+      "id": "e602"
+    },
+    {
+      "classTitle": "Pilates",
+      "time": "6:30 – 7:30 PM",
+      "day": "Thu",
+      "trainer": "Khusboo Shah",
+      "status": "Open",
+      "id": "409b"
+    },
+    {
+      "classTitle": "Strength Flow",
+      "time": "6:30 – 7:30 PM",
+      "day": "Fri",
+      "trainer": "Sanya Kapoor",
+      "status": "Open",
+      "id": "2927"
+    },
+    {
+      "classTitle": "Meditation",
+      "time": "6:30 – 7:30 PM",
+      "day": "Sat",
+      "trainer": "Aarav Mehta",
+      "status": "Open",
+      "id": "7566"
+    },
+    {
+      "classTitle": "Meditation",
+      "time": "7:30 – 8:30 PM",
+      "day": "Mon",
+      "trainer": "Aarav Mehta",
+      "status": "Open",
+      "id": "9e42"
+    },
+    {
+      "classTitle": "Yoga",
+      "time": "7:30 – 8:30 PM",
+      "day": "Tue",
+      "trainer": "Aarav Mehta",
+      "status": "Open",
+      "id": "d977"
+    },
+    {
+      "classTitle": "HIIT",
+      "time": "7:30 – 8:30 PM",
+      "day": "Wed",
+      "trainer": "Sanya Kapoor",
+      "status": "Open",
+      "id": "f94f"
+    },
+    {
+      "classTitle": "Yoga",
+      "time": "7:30 – 8:30 PM",
+      "day": "Thu",
+      "trainer": "Aarav Mehta",
+      "status": "Open",
+      "id": "f392"
+    },
+    {
+      "classTitle": "Zumba",
+      "time": "7:30 – 8:30 PM",
+      "day": "Fri",
+      "trainer": "Rohan Das",
+      "status": "Open",
+      "id": "6404"
+    },
+    {
+      "classTitle": "Restorative Yoga",
+      "time": "7:30 – 8:30 PM",
+      "day": "Sat",
+      "trainer": "Aarav Mehta",
+      "status": "Open",
+      "id": "2af0"
+    }
+  ],
+  "students": [
+    {
+      "id": "0757",
+      "name": "Jitesh Kumar ",
+      "course": "Java Full Stack",
+      "status": "ongoing"
+    },
+    {
+      "id": "e3c9",
+      "name": "Ifrah",
+      "course": "CSE",
+      "status": "Ongoing"
+    },
+    {
+      "id": "a318",
+      "name": "Hamza Amin",
+      "course": "JAVA ",
+      "status": "ongoing"
+    },
+    {
+      "id": "4eb3",
+      "name": "Trisha",
+      "course": "Mern",
+      "status": "ongoing"
+    }
+  ]
+}
